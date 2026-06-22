@@ -1,0 +1,129 @@
+.auth-page {
+    position: relative;
+    min-height: 100svh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(1rem, 4vw, 2.5rem);
+    background: #0d1117;
+    color: #e6edf3;
+
+    &::before {
+        display: none;
+    }
+
+    .form-container {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 25rem);
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+        padding: clamp(1.35rem, 5vw, 2rem);
+        background: #161b22;
+        border: 1px solid #2a3348;
+        border-radius: 0.75rem;
+        box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.28);
+
+        h1 {
+            margin: 0;
+            color: #f8fafc;
+            font-size: clamp(2rem, 8vw, 2.6rem);
+            line-height: 1.05;
+            letter-spacing: 0;
+        }
+
+        > p {
+            margin: 0;
+            color: #9ca7b7;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+        width: 100%;
+    }
+
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+
+        label {
+            color: #c9d1d9;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        input {
+            width: 100%;
+            min-height: 3rem;
+            border: 1px solid #2a3348;
+            outline: none;
+            padding: 0.85rem 1rem;
+            border-radius: 0.55rem;
+            background: #1e2535;
+            color: #e6edf3;
+            font: inherit;
+            font-size: 1rem;
+            transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+
+            &::placeholder {
+                color: #7d8590;
+            }
+
+            &:focus {
+                border-color: #ff2d78;
+                background: #20283a;
+                box-shadow: 0 0 0 0.22rem rgba(255, 45, 120, 0.14);
+            }
+        }
+    }
+
+    .button {
+        width: 100%;
+        min-height: 3rem;
+        margin-top: 0.25rem;
+        border-radius: 0.55rem;
+        font-size: 1rem;
+        font-weight: 700;
+    }
+
+    a {
+        color: #ff6b9d;
+        font-weight: 700;
+        text-decoration: none;
+
+        &:hover {
+            color: #ff8ab0;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-page {
+        align-items: center;
+        padding: 1rem;
+
+        .form-container {
+            border-radius: 0.65rem;
+        }
+    }
+}
+
+@media (max-width: 360px) {
+    .auth-page {
+        padding: 0.75rem;
+
+        .form-container {
+            padding: 1rem;
+        }
+    }
+}
