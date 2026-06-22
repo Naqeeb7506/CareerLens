@@ -55,12 +55,6 @@ export const useAuth = () =>{
 
     useEffect(()=>{
         const getAndSetUser = async () => {
-            if (!document.cookie.includes("token=")) {
-                setUser(null)
-                setLoading(false)
-                return
-            }
-
             try {
                 const data = await getMe()
                 setUser(data.user)
